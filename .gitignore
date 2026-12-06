@@ -5,16 +5,3 @@ android/build/
 android/local.properties
 *.apk
 .DS_Store
-
-# Build, cache & secret exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-__pycache__/
-.venv/
-*.aab
-*.ipa

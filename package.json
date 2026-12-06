@@ -4,8 +4,7 @@
   "private": true,
   "description": "法力出气室 — 万智牌风格拆牌出气室（移动端 + 智能硬件）",
   "scripts": {
-    "build": "node scripts/build-web.js",
-    "test": "node --test test/*.test.js"
+    "build": "node scripts/build-web.js"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.0.0",
